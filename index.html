@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mindfulness & Meditation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Mindfulness</div>
+      <ul class="nav-center">
+        <li><a href="#meditation">Meditation</a></li>
+        <li><a href="#types">Types</a></li>
+        <li><a href="#evidence">Science</a></li>
+        <li><a href="#mindfulness">Mindfulness</a></li>
+        <li><a href="#offers">Offers</a></li>
+      </ul>
+      <div class="nav-right">
+        <button id="languageBtn">EN</button>
+        <a href="meditation.html" target="_blank" class="start-btn">Start Meditating</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <canvas id="bgCanvas"></canvas>
+    <div class="hero-content">
+      <h1>Find Calm, Focus, and Balance</h1>
+      <p>Learn meditation and mindfulness practices to enrich your personal and professional life.</p>
+      <button id="learnMoreBtn">Learn More</button>
+    </div>
+  </section>
+
+  <main>
+    <section id="meditation" class="fade-section">
+      <h2>What is Meditation?</h2>
+      <p>Meditation is the practice of training the mind to focus, remain present, and achieve mental clarity. It helps reduce stress, improve concentration, and support well-being.</p>
+    </section>
+
+    <section id="types" class="fade-section">
+      <h2>Types of Meditation</h2>
+      <div class="accordion">
+        <div class="accordion-item">
+          <button class="accordion-header">Mindfulness Meditation</button>
+          <div class="accordion-content">
+            <p>Focus on the present moment, observing thoughts and sensations without judgment. Ideal for reducing stress and increasing awareness.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">Transcendental Meditation</button>
+          <div class="accordion-content">
+            <p>Use a mantra or repeated phrase to transcend ordinary thought and enter a state of deep relaxation and mental clarity.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">Guided Visualization</button>
+          <div class="accordion-content">
+            <p>Follow guided imagery to visualize peaceful or healing scenes, helping to relax the mind and body.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">Body Scan Relaxation</button>
+          <div class="accordion-content">
+            <p>Focus sequentially on each part of the body to release tension and increase bodily awareness, promoting deep relaxation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="evidence" class="fade-section">
+      <h2>Scientific Evidence</h2>
+      <p>Research shows meditation reduces stress, improves concentration, boosts emotional health, and supports physical well-being.</p>
+    </section>
+
+    <section id="mindfulness" class="fade-section">
+      <h2>Mindfulness</h2>
+      <div class="grid">
+        <div class="card fade-card">
+          <h3>Personal / Individual</h3>
+          <p>Integrate mindfulness into daily routines to enhance clarity and calm.</p>
+        </div>
+        <div class="card fade-card">
+          <h3>Workplace</h3>
+          <p>Boost productivity, reduce burnout, and improve communication through workplace mindfulness programs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="offers" class="fade-section">
+      <h2>Corporate Offers</h2>
+      <div class="grid">
+        <div class="card fade-card">
+          <h3>Mindfulness Everyday</h3>
+          <p>Daily guidance to bring balance into busy lives, including exercises and tips.</p>
+        </div>
+        <div class="card fade-card">
+          <h3>Personal Guide</h3>
+          <p>One-on-one sessions tailored to personal needs. Learn meditation techniques deeply.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mindfulness. All rights reserved.</p>
+  </footer>
+
+  <audio id="dropSound" src="drop.mp3" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
